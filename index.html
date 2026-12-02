@@ -13,7 +13,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@500;700&family=Rubik:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@400&family=Rubik:wght@300;400&display=swap" rel="stylesheet">
 <style>
 :root{
   --bg:#FBF1EE; --paper:#FFF9F7; --ink:#2A0F17; --muted:#7A5A60; --line:#EBD3D3;
@@ -22,13 +22,13 @@
 }
 *{box-sizing:border-box}
 html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 var(--body);-webkit-font-smoothing:antialiased}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 17px/1.55 var(--body);-webkit-font-smoothing:antialiased}
 img{display:block;max-width:100%;height:auto}
 a{color:inherit}
 .wrap{width:min(1160px,100% - 48px);margin:0 auto}
-h1,h2,h3{font-family:var(--head);font-weight:700;margin:0;letter-spacing:-.01em}
+h1,h2,h3{font-family:var(--head);font-weight:400;margin:0;letter-spacing:-.01em}
 .eyebrow{font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--cherry);margin:0 0 14px}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 26px;border-radius:999px;background:var(--cherry);color:#fff;font:500 16px var(--body);text-decoration:none;border:1.5px solid var(--cherry);transition:background .2s,color .2s}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 26px;border-radius:999px;background:var(--cherry);color:#fff;font:400 16px var(--body);text-decoration:none;border:1.5px solid var(--cherry);transition:background .2s,color .2s}
 .btn:hover{background:var(--ink);border-color:var(--ink)}
 .btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
 .btn.ghost:hover{background:var(--ink);color:var(--bg)}
@@ -41,7 +41,7 @@ section>.wrap{width:min(1160px,100% - 48px)}
 
 header{position:fixed;left:0;right:0;top:0;z-index:300;background:color-mix(in srgb,var(--bg) 90%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .bar{display:flex;align-items:center;justify-content:space-between;height:68px}
-.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font:700 26px/1 var(--head);color:var(--cherry);letter-spacing:-.02em}
+.logo{display:flex;align-items:center;gap:8px;text-decoration:none;font:400 26px/1 var(--head);color:var(--cherry);letter-spacing:-.02em}
 .logo svg{width:28px;height:28px}
 nav{display:flex;gap:28px;font-size:15px;align-items:center}
 nav a{text-decoration:none;color:var(--muted)}
@@ -56,7 +56,7 @@ nav a.btn{color:#fff}
 .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:32px}
 .hero-facts{display:flex;gap:34px;margin:40px 0 0;padding:24px 0 0;border-top:1px solid var(--line)}
 .hero-facts div{display:flex;flex-direction:column}
-.hero-facts b{font:700 22px/1.1 var(--head)}
+.hero-facts b{font:400 22px/1.1 var(--head)}
 .hero-facts span{font-size:14px;color:var(--muted);margin-top:8px}
 .hero-img{position:relative}
 .hero-img img{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:28px}
@@ -83,7 +83,7 @@ nav a.btn{color:#fff}
 .cf-cap dl{width:100%;max-width:340px;margin:24px 0 0;font-size:15px}
 .cf-cap dl div{display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid var(--line)}
 .cf-cap dt{color:var(--muted)}
-.cf-cap dd{margin:0;font-weight:500;text-align:right}
+.cf-cap dd{margin:0;font-weight:400;text-align:right}
 .cf-cap .note{font-size:13px;color:var(--muted);margin:12px 0 0}
 .cf-cap.swap .sub,.cf-cap.swap h3{animation:cf-fade .35s ease}
 @keyframes cf-fade{from{opacity:0;transform:translateY(4px)}to{opacity:1;transform:none}}
@@ -131,7 +131,7 @@ nav a.btn{color:#fff}
 .rev-grid blockquote p{margin:0;font-size:19px}
 .rev-grid cite{display:block;margin-top:10px;font-style:normal;font-size:14px;color:var(--muted)}
 .score{display:flex;gap:10px;align-items:baseline;margin-top:20px;color:var(--muted);font-size:15px}
-.score b{font:700 36px var(--head);color:var(--ink)}
+.score b{font:400 36px var(--head);color:var(--ink)}
 
 /* find */
 .find-grid{display:grid;grid-template-columns:.9fr 1.1fr;gap:56px;align-items:center}
